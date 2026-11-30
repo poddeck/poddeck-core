@@ -62,7 +62,7 @@ dependencies {
   implementation("org.hibernate.orm:hibernate-core:7.4.17.Final")
   implementation("org.reflections:reflections:0.10.2")
 
-  implementation("io.grpc:grpc-stub:1.85.1")
+  implementation("io.grpc:grpc-stub:1.86.0")
   implementation("io.grpc:grpc-protobuf:1.85.1")
   implementation("io.grpc:grpc-netty:1.86.0")
 
