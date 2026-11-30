@@ -63,7 +63,7 @@ dependencies {
   implementation("org.reflections:reflections:0.10.2")
 
   implementation("io.grpc:grpc-stub:1.86.0")
-  implementation("io.grpc:grpc-protobuf:1.85.1")
+  implementation("io.grpc:grpc-protobuf:1.86.0")
   implementation("io.grpc:grpc-netty:1.86.0")
 
   implementation(platform("io.netty:netty-bom:4.2.21.Final"))
