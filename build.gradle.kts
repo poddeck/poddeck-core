@@ -28,7 +28,7 @@ dependencies {
   // Override Spring Boot 4.0.6's managed Tomcat 11.0.21 to patch
   // CVE-2026-41293/-43512/-43515/-41284/-42498/-43513 (fixed in 11.0.22)
   constraints {
-    implementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.27")
+    implementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
     implementation("org.apache.tomcat.embed:tomcat-embed-el:11.0.27")
     implementation("org.apache.tomcat.embed:tomcat-embed-websocket:11.0.29")
 
