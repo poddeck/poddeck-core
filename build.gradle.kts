@@ -67,7 +67,7 @@ dependencies {
   implementation("io.grpc:grpc-netty:1.86.0")
 
   implementation(platform("io.netty:netty-bom:4.2.21.Final"))
-  implementation("com.google.protobuf:protobuf-java:4.36.2")
+  implementation("com.google.protobuf:protobuf-java:4.37.0")
   implementation("com.google.protobuf:protobuf-java-util:4.36.2")
 
   implementation("org.springframework.boot:spring-boot-starter-web:4.2.0")
