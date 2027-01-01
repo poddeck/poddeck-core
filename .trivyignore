@@ -1,2 +1,5 @@
 # jackson-core: no fix available yet
 GHSA-2m67-wjpj-xhg9
+
+# jjwt: no fix available yet, only affects JWE decryption which is not used
+CVE-2026-142242
