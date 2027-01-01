@@ -70,7 +70,7 @@ dependencies {
   implementation("com.google.protobuf:protobuf-java:4.37.0")
   implementation("com.google.protobuf:protobuf-java-util:4.37.0")
 
-  implementation("org.springframework.boot:spring-boot-starter-web:4.2.0")
+  implementation("org.springframework.boot:spring-boot-starter-web:4.2.1")
   implementation("org.springframework.boot:spring-boot-starter-data-jpa:4.2.1")
   implementation("com.h2database:h2:2.5.252")
 
